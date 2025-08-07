@@ -11,7 +11,7 @@ To set up an office network with four VLANs: one for regular office staff, one f
 one for IT and one for VoIP (Voice over IP) devices like IP phones. A core switch will
 connect two access switches, and you will test connectivity between them.
 
-### Activity 1: Set up the environment by add Devices to the Workspace
+### Activity 1: Set up the environment by adding Devices to the Workspace
 - From the End Devices section and the Network Devices section, drag and drop:
   - 5 PCs (PC-0, PC-1, PC-2, PC-3, PC-5), 2 IP Phones (IP Phone 0, IP Phone 1)
   - 3 Switches (Switch-0, Switch-1, Switch-2) <br>
